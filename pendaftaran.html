@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Peserta Didik Baru - MA Bahrul Ulum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        ">
+            <!-- Logo -->
+            <img 
+                src="assets/images/logo.png" 
+                alt="Logo MA Bahrul Ulum"
+                style="
+                    width: 45px;
+                    height: 45px;
+                    object-fit: contain;
+                "
+            >
+
+            <!-- Nama Sekolah -->
+            <h1 style="
+                margin: 0;
+                font-family: 'Poppins', 'Segoe UI', sans-serif;
+                font-weight: 700;
+                font-size: 1.8rem;
+                letter-spacing: 1px;
+                text-shadow:
+                    1px 1px 2px rgba(0,0,0,0.15),
+                    -1px -1px 2px rgba(255,255,255,0.6);
+            ">
+                <span style="color: #f1c40f;">MA</span>
+                <span style="color: #1f7a3a;"> Bahrul Ulum</span>
+            </h1>
+        </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="guru.html">Guru</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="artikel.html">Artikel</a></li>
+                <li><a href="kegiatan.html">Kegiatan</a></li>
+                <li><a href="pendaftaran.html" class="active">Pendaftaran</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Pendaftaran -->
+    <section class="hero hero-pendaftaran">
+        <div class="hero-content">
+            <span class="hero-badge">📚 Tahun Ajaran 2025/2026</span>
+            <h2>Pendaftaran Peserta Didik Baru</h2>
+            <p>Bergabunglah bersama kami untuk meraih masa depan yang gemilang</p>
+            <a href="#" id="btn-daftar-hero" class="btn-cta" target="_blank" rel="noopener noreferrer">
+                ✨ Daftar Sekarang
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Info Pendaftaran -->
+        <section class="section">
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="info-icon">📅</div>
+                    <h3>Periode Pendaftaran</h3>
+                    <p id="periode-pendaftaran">1 Januari - 31 Maret 2025</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">💰</div>
+                    <h3>Biaya Pendaftaran</h3>
+                    <p id="biaya-pendaftaran">Rp 150.000</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🎓</div>
+                    <h3>Gelombang</h3>
+                    <p id="gelombang-pendaftaran">Gelombang 1</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alur Pendaftaran -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📋 Alur Pendaftaran</h2>
+            </div>
+            <div class="timeline" id="alur-pendaftaran">
+                <!-- Diisi oleh JavaScript -->
+            </div>
+        </section>
+
+        <!-- Syarat Pendaftaran -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📄 Syarat Pendaftaran</h2>
+            </div>
+            <div class="syarat-box">
+                <ul class="syarat-list" id="syarat-pendaftaran">
+                    <!-- Diisi oleh JavaScript -->
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section">
+            <div class="cta-box">
+                <h2>Siap Bergabung?</h2>
+                <p>Klik tombol di bawah untuk mengisi formulir pendaftaran online</p>
+                <a href="#" id="btn-daftar-main" class="btn-cta btn-large" target="_blank" rel="noopener noreferrer">
+                    📝 Isi Formulir Pendaftaran
+                </a>
+                <p class="cta-note">Formulir akan terbuka di tab baru (Google Form)</p>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📞 Butuh Bantuan?</h2>
+            </div>
+            <div class="kontak-pendaftaran">
+                <p>Jika ada pertanyaan seputar pendaftaran, silakan hubungi:</p>
+                <div class="kontak-items">
+                    <a href="#" id="kontak-whatsapp" class="kontak-item" target="_blank" rel="noopener noreferrer">
+                        <span class="kontak-icon">💬</span>
+                        <span>WhatsApp Panitia</span>
+                    </a>
+                    <a href="#" id="kontak-telepon" class="kontak-item">
+                        <span class="kontak-icon">📱</span>
+                        <span id="nomor-telepon">(021) 1234-5678</span>
+                    </a>
+                    <a href="#" id="kontak-email" class="kontak-item">
+                        <span class="kontak-icon">✉️</span>
+                        <span id="alamat-email">info@mabahrululum.sch.id</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-full">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>MA Bahrul Ulum</h3>
+                    <p id="footer-alamat">Jl. Pendidikan No. 123, Desa Sukamaju</p>
+                    <p id="footer-kontak">📞 (021) 1234-5678</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="artikel.html">Artikel</a></li>
+                        <li><a href="pendaftaran.html">Pendaftaran</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Media Sosial</h4>
+                    <div class="social-icons" id="footer-social">
+                        <!-- Diisi oleh JavaScript -->
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MA Bahrul Ulum. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data-sekolah.js"></script>
+    <script src="js/pages-render.js"></script>
+</body>
+</html>

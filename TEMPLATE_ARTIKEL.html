@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[JUDUL ARTIKEL] - MA Bahrul Ulum</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/article.css">
+</head>
+<body data-article-id="[ID_ARTIKEL]">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>MA Bahrul Ulum</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../tentang.html">Tentang Kami</a></li>
+                <li><a href="../guru.html">Guru</a></li>
+                <li><a href="../galeri.html">Galeri</a></li>
+                <li><a href="../artikel.html" class="active">Artikel</a></li>
+                <li><a href="../kegiatan.html">Kegiatan</a></li>
+                <li><a href="../pendaftaran.html">Pendaftaran</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Article Page -->
+    <main class="article-page">
+        <div class="article-layout">
+            <!-- Main Content -->
+            <article class="article-main">
+                <header class="article-header">
+                    <span class="article-category">[KATEGORI]</span>
+                    <h1 class="article-title">[JUDUL ARTIKEL]</h1>
+                    <div class="article-meta-info">
+                        <span class="meta-item">📅 [TANGGAL]</span>
+                        <span class="meta-divider">•</span>
+                        <span class="meta-item">✍️ [NAMA PENULIS]</span>
+                        <span class="meta-divider">•</span>
+                        <span class="meta-item">⏱️ [X] menit baca</span>
+                    </div>
+                </header>
+
+                <img src="../[PATH_GAMBAR]" alt="[DESKRIPSI GAMBAR]" class="article-featured-image">
+
+                <div class="article-body">
+                    <p>[PARAGRAF PEMBUKA - Jelaskan topik artikel secara menarik]</p>
+                    
+                    <h2>[JUDUL SECTION 1]</h2>
+                    <p>[ISI SECTION 1]</p>
+                    <ul>
+                        <li>[POIN 1]</li>
+                        <li>[POIN 2]</li>
+                        <li>[POIN 3]</li>
+                    </ul>
+                    
+                    <h2>[JUDUL SECTION 2]</h2>
+                    <p>[ISI SECTION 2]</p>
+                    
+                    <blockquote>
+                        [KUTIPAN PENTING ATAU HIGHLIGHT]
+                    </blockquote>
+                    
+                    <h2>[JUDUL SECTION 3]</h2>
+                    <p>[ISI SECTION 3]</p>
+                    
+                    <p>[PARAGRAF PENUTUP]</p>
+                </div>
+
+                <div class="article-footer">
+                    <a href="../artikel.html" class="btn-secondary">← Kembali ke Artikel</a>
+                </div>
+            </article>
+
+            <!-- Sidebar -->
+            <aside class="article-sidebar">
+                <!-- Author Box (diisi otomatis oleh JavaScript) -->
+                <div id="author-box" class="author-box"></div>
+
+                <!-- Related Articles -->
+                <div class="related-articles">
+                    <h4>📚 Artikel Lainnya</h4>
+                    <ul id="related-articles-list" class="related-list"></ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sekolah Kami. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/data-authors.js"></script>
+    <script src="../js/data-articles.js"></script>
+    <script src="../js/article-render.js"></script>
+</body>
+</html>
+
+<!--
+╔══════════════════════════════════════════════════════════════════╗
+║                    PANDUAN PENGGUNAAN TEMPLATE                    ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                   ║
+║  1. COPY file ini → beri nama: artikel-[NOMOR].html              ║
+║     Contoh: artikel-6.html                                        ║
+║                                                                   ║
+║  2. LETAKKAN di folder: artikel/                                  ║
+║                                                                   ║
+║  3. GANTI placeholder berikut:                                    ║
+║     • [ID_ARTIKEL] → nomor ID artikel (misal: 6)                 ║
+║     • [JUDUL ARTIKEL] → judul artikel Anda                       ║
+║     • [KATEGORI] → Berita/Prestasi/Kegiatan/dll                  ║
+║     • [TANGGAL] → format: 20 Januari 2025                        ║
+║     • [NAMA PENULIS] → nama penulis                              ║
+║     • [PATH_GAMBAR] → path gambar (assets/images/xxx.jpg)        ║
+║     • [ISI...] → konten artikel Anda                             ║
+║                                                                   ║
+║  4. TAMBAHKAN data di js/data-articles.js:                       ║
+║     {                                                             ║
+║         id: 6,                                                    ║
+║         judul: "Judul Artikel",                                   ║
+║         authorId: "admin",  // sesuai data-authors.js            ║
+║         tanggal: "2025-01-20",                                    ║
+║         ringkasan: "Ringkasan singkat...",                        ║
+║         gambar: "assets/images/xxx.jpg",                          ║
+║         kategori: "Berita",                                       ║
+║         featured: false,                                          ║
+║         file: "artikel/artikel-6.html"                            ║
+║     }                                                             ║
+║                                                                   ║
+║  5. PASTIKAN authorId ada di js/data-authors.js                  ║
+║     Jika penulis baru, tambahkan datanya dulu.                   ║
+║                                                                   ║
+║  6. SELESAI! Author Box & Related Articles otomatis tampil.      ║
+║                                                                   ║
+╚══════════════════════════════════════════════════════════════════╝
+-->

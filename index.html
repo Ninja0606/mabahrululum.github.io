@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MA Bahrul Ulum - Beranda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        ">
+            <!-- Logo -->
+            <img 
+                src="assets/images/logo.png" 
+                alt="Logo MA Bahrul Ulum"
+                style="
+                    width: 45px;
+                    height: 45px;
+                    object-fit: contain;
+                "
+            >
+
+            <!-- Nama Sekolah -->
+            <h1 style="
+                margin: 0;
+                font-family: 'Poppins', 'Segoe UI', sans-serif;
+                font-weight: 700;
+                font-size: 1.8rem;
+                letter-spacing: 1px;
+                text-shadow:
+                    1px 1px 2px rgba(0,0,0,0.15),
+                    -1px -1px 2px rgba(255,255,255,0.6);
+            ">
+                <span style="color: #f1a90f;">MA</span>
+                <span style="color: #1f7a3a;"> Bahrul Ulum</span>
+            </h1>
+        </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="guru.html">Guru</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="artikel.html">Artikel</a></li>
+                <li><a href="kegiatan.html">Kegiatan</a></li>
+                <li><a href="pendaftaran.html">Pendaftaran</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 style="
+            color: #ff9800;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            text-shadow:
+                2px 2px 4px rgba(0,0,0,0.5),
+                -1px -1px 2px rgba(255,255,255,0.4);
+        ">
+            Selamat Datang di
+        </h2>
+        <h1 style="
+        font-size: 3.2rem;
+        font-weight: 800;
+        margin-bottom: 1rem;
+        letter-spacing: 2px;
+        text-shadow:
+            3px 3px 6px rgba(0,0,0,0.6),
+            -2px -2px 3px rgba(255,255,255,0.5);
+    ">
+        <span style="color: #e0b50a;">MA</span>
+        <span style="color: #00a70e;"> Bahrul Ulum</span>
+        </h1>
+        <p style="
+        font-size: 1.2rem;
+        color: aqua;
+        max-width: 700px;
+        font-family: Poppins;
+        margin: 0 auto;
+        text-shadow: 1px 1px 4px rgba(8, 8, 8, 0.993);
+        ">
+        Membangun generasi yang Cerdas, berkarakter Islami, dan mampu bersaing meraih prestasi gemilang
+        </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Artikel Terbaru -->
+        <section class="section">
+            <div class="section-header">
+                <h2>Artikel Terbaru</h2>
+                <a href="artikel.html" class="btn-secondary">Lihat Semua</a>
+            </div>
+            <div id="articles-home" class="grid grid-3">
+                <!-- Diisi oleh render.js -->
+            </div>
+        </section>
+
+        <!-- Kegiatan Terbaru -->
+        <section class="section">
+            <div class="section-header">
+                <h2>Kegiatan Sekolah</h2>
+                <a href="kegiatan.html" class="btn-secondary">Lihat Semua</a>
+            </div>
+            <div id="activities-home" class="grid grid-3">
+                <!-- Diisi oleh render.js -->
+            </div>
+        </section>
+
+        <!-- Guru Unggulan -->
+        <section class="section">
+            <div class="section-header">
+                <h2>Tim Pengajar Kami</h2>
+                <a href="guru.html" class="btn-secondary">Lihat Semua</a>
+            </div>
+            <div id="teachers-home" class="grid grid-4">
+                <!-- Diisi oleh render.js -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MA Bahrul Ulum. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="js/data-authors.js"></script>
+    <script src="js/data-articles.js"></script>
+    <script src="js/data-kegiatan.js"></script>
+    <script src="js/data-guru.js"></script>
+    <script src="js/render.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kegiatan - MA Bahrul Ulum</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        ">
+            <!-- Logo -->
+            <img 
+                src="assets/images/logo.png" 
+                alt="Logo MA Bahrul Ulum"
+                style="
+                    width: 45px;
+                    height: 45px;
+                    object-fit: contain;
+                "
+            >
+
+            <!-- Nama Sekolah -->
+            <h1 style="
+                margin: 0;
+                font-family: 'Poppins', 'Segoe UI', sans-serif;
+                font-weight: 700;
+                font-size: 1.8rem;
+                letter-spacing: 1px;
+                text-shadow:
+                    1px 1px 2px rgba(0,0,0,0.15),
+                    -1px -1px 2px rgba(255,255,255,0.6);
+            ">
+                <span style="color: #f1c40f;">MA</span>
+                <span style="color: #1f7a3a;"> Bahrul Ulum</span>
+            </h1>
+        </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="guru.html">Guru</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="artikel.html">Artikel</a></li>
+                <li><a href="kegiatan.html" class="active">Kegiatan</a></li>
+                <li><a href="pendaftaran.html">Pendaftaran</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h2 style="
+            color: #d8d7d6;
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-family: Poppins;
+            text-shadow:
+                2px 2px 4px rgba(0,0,0,0.5),
+                -1px -1px 2px rgba(255,255,255,0.4);
+            ">
+            <span style="color: #e0b50a;">Kegiatan</span>
+            <span style="color: #00a70e;">Sekolah</span>
+            </h2>
+            <p>Kegiatan yang membentuk karakter dan nilai kekompakan siswa</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div id="activities-list" class="grid grid-2">
+            <!-- Diisi oleh render.js -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MA Bahrul Ulum. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="js/data-kegiatan.js"></script>
+    <script src="js/render.js"></script>
+</body>
+</html>
